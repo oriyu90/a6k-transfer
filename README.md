@@ -58,8 +58,8 @@ The signing key is not included in this repository.
 
 Yuki_Orita（折田悠希 / おりたゆうき）
 
-- 公式サイト: https://studio-rizi.pages.dev/
-- 紹介ページ: https://studio-rizi.pages.dev/projects/a6k-transfer/
+- 公式サイト: https://yukiorita.pages.dev/
+- 紹介ページ: https://yukiorita.pages.dev/projects/a6k-transfer/
 - X: https://x.com/InovateofRIZI
 - Discord（バグ報告・告知用）: https://discord.gg/x7KXhNTD8M
 - GitHub: https://github.com/oriyu90/a6k-transfer
